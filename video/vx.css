@@ -1,0 +1,95 @@
+/* Gaya 5 alat video (dari Amajing Video), dikunci di dalam #vx supaya tidak mengganggu alat lain.
+   Warna mengikuti tema Amajing Converter (termasuk mode gelap). */
+#vx{--c:var(--accent);--cl:var(--soft);--card:var(--panel);--tx:var(--ink);--mut:var(--muted);--bd:var(--line);--red:var(--err);--r:14px}
+#vx .hidden{display:none !important}
+#vx .muted{color:var(--mut)}
+#vx .small{font-size:13px}
+#vx .center{text-align:center}
+#vx a{color:var(--c)}
+#vx .vx-engine{display:flex;justify-content:flex-end;margin:-6px 0 6px}
+#vx .engine{font-size:12px;padding:3px 10px;border-radius:99px;background:var(--soft);color:var(--mut);white-space:nowrap}
+#vx .engine.ok{background:#16a34a22;color:var(--ok)}
+#vx .engine.err{background:#dc262622;color:var(--err)}
+#vx .tab{display:none}
+#vx .tab.on{display:block}
+#vx .lead{margin:0 0 16px;color:var(--mut)}
+#vx .card{display:block;background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:14px;margin-bottom:12px}
+#vx label{display:block;font-size:13px;color:var(--mut);font-weight:600}
+#vx input,#vx select,#vx button{font:inherit}
+#vx input:not([type=radio]):not([type=checkbox]):not([type=file]),#vx select{
+  width:100%;margin-top:4px;padding:10px 11px;border:1px solid var(--bd);border-radius:10px;background:var(--panel);color:var(--tx);font-weight:400}
+#vx input.time{font-variant-numeric:tabular-nums}
+#vx .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:8px}
+#vx .trow{display:flex;gap:6px;align-items:center}
+#vx .trow input{flex:1;min-width:0}
+#vx .pick{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:22px 12px;border:2px dashed var(--line);
+  border-radius:12px;background:var(--panel);color:var(--c);cursor:pointer;text-align:center}
+#vx .pick:hover,#vx .pick.drag{background:var(--cl);border-color:var(--c)}
+#vx .pick input{position:absolute;inset:0;opacity:0;cursor:pointer}
+#vx .pick b{font-size:16px}
+#vx .pick span{font-weight:400;font-size:13px;color:var(--mut)}
+#vx .pick.has{padding:10px;flex-direction:row;justify-content:center;gap:8px}
+#vx .pick.has span{display:none}
+#vx .meta{margin:10px 0 0;font-size:13px;color:var(--mut)}
+#vx .meta b{color:var(--tx)}
+#vx .player{margin-top:10px}
+#vx video,#vx .out audio,#vx .out img{width:100%;max-height:56vh;border-radius:10px;background:#000;display:block;margin:0}
+#vx .out audio{background:none;height:auto}
+#vx .nopreview{padding:22px 12px;border-radius:10px;background:#2a2635;color:#ddd;text-align:center;font-size:13px}
+#vx .tl{position:relative;height:34px;margin-top:8px;border-radius:8px;background:var(--line);cursor:pointer;overflow:hidden;touch-action:none}
+#vx .tl i{position:absolute;top:0;bottom:0}
+#vx .tl .keep{background:#0057b899}
+#vx .tl .drop{background:repeating-linear-gradient(45deg,#d93a4acc 0 6px,#d93a4a88 6px 12px)}
+#vx .tl .pend{background:#f0a23288}
+#vx .tl .head{width:2px;background:var(--ink)}
+#vx .nowrow{display:flex;justify-content:space-between;margin-top:4px;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+#vx button{cursor:pointer}
+#vx button:disabled{opacity:.45;cursor:not-allowed}
+#vx .mini{border:1px solid var(--bd);background:var(--panel);border-radius:10px;padding:9px 10px;margin-top:4px;white-space:nowrap;color:var(--c);font-weight:600;font-size:13px}
+#vx .go{width:100%;margin-top:12px;border:0;border-radius:12px;padding:14px;background:var(--c);color:var(--accent-ink);font-size:16px;font-weight:700}
+#vx .go:hover:not(:disabled){filter:brightness(1.08)}
+#vx .ghost{border:1px solid var(--bd);background:var(--panel);color:var(--tx);border-radius:10px;padding:9px 16px;font-weight:600}
+#vx .btnrow{display:flex;gap:8px}
+#vx .btnrow .mark{flex:1;border:1px solid var(--bd);background:var(--panel);border-radius:12px;padding:12px 8px;font-weight:700;color:var(--tx)}
+#vx #cut-start{color:var(--red)}
+#vx .opts{border:0;padding:0;margin:12px 0 0;display:grid;gap:8px;align-items:stretch}
+#vx .radio,#vx .check{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:var(--tx);font-size:14px;padding:10px;border:1px solid var(--bd);border-radius:10px;cursor:pointer}
+#vx .radio:has(input:checked),#vx .check:has(input:checked){border-color:var(--c);background:var(--cl)}
+#vx .radio input,#vx .check input{margin-top:3px;accent-color:var(--c)}
+#vx .check{margin-top:10px}
+#vx .chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+#vx .chips button{border:1px solid var(--bd);background:var(--panel);color:var(--tx);border-radius:99px;padding:8px 13px;font-weight:600}
+#vx .chips button.on{background:var(--c);border-color:var(--c);color:var(--accent-ink)}
+#vx .chips.fmt button{min-width:70px}
+#vx .segs,#vx .clips{margin:10px 0 6px;padding:0;list-style:none;display:grid;gap:6px}
+#vx .segs li,#vx .clips li{display:flex;align-items:center;gap:8px;padding:8px 10px;border:1px solid var(--bd);border-radius:10px;font-size:14px}
+#vx .segs li span,#vx .clips li .nm{flex:1;min-width:0}
+#vx .clips li .nm b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#vx .clips li .nm small{color:var(--mut)}
+#vx .clips li .no{width:24px;height:24px;border-radius:50%;background:var(--cl);color:var(--c);display:grid;place-items:center;font-weight:700;font-size:12px;flex:none}
+#vx .icon{border:1px solid var(--bd);background:var(--panel);color:var(--tx);border-radius:8px;width:34px;height:34px;flex:none;font-size:14px}
+#vx .manual{margin-top:10px;font-size:13px;color:var(--mut)}
+#vx .manual .trow{margin-top:6px}
+#vx .out .res{background:var(--card);border:2px solid var(--ok);border-radius:var(--r);padding:14px;margin-bottom:12px}
+#vx .out .res h3{margin:0 0 8px;font-size:16px;color:var(--ok)}
+#vx .out .err{background:#fff0f1;border:1px solid #f3b5bc;color:#8a1d2a;border-radius:var(--r);padding:12px 14px;margin-bottom:12px;font-size:14px}
+#vx .out .err pre{white-space:pre-wrap;font-size:11px;margin:8px 0 0;color:#6b3a40}
+#vx .resinfo{margin:8px 0;font-size:14px}
+#vx .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#vx .actions .dl{flex:1 1 160px;text-align:center;text-decoration:none;background:var(--ok);color:#fff;border-radius:12px;padding:12px;font-weight:700}
+#vx .actions button{border:1px solid var(--bd);background:var(--panel);color:var(--tx);border-radius:12px;padding:10px 12px;font-weight:600}
+#vx .next{margin-top:10px;font-size:13px;color:var(--mut)}
+#vx .next button{border:1px solid var(--bd);background:var(--panel);border-radius:99px;padding:6px 11px;margin:4px 4px 0 0;font-size:13px;font-weight:600;color:var(--c)}
+#vx .busy{position:fixed;inset:0;z-index:40;background:#0b1f3acc;display:grid;place-items:center;padding:20px}
+#vx .busy-box{background:var(--panel);color:var(--ink);border-radius:16px;padding:20px;width:min(420px,100%);text-align:center;display:grid;gap:10px}
+#vx .bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden;margin:0}
+#vx .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),#5AA9FF);transition:width .3s}
+#vx .bar.ind i{width:35% !important;animation:vxind 1.2s infinite ease-in-out}
+@keyframes vxind{from{transform:translateX(-100%)}to{transform:translateX(300%)}}
+#vx .log{margin:16px 0 8px;font-size:13px;color:var(--mut)}
+#vx .log pre{max-height:220px;overflow:auto;background:#1d1b26;color:#c9c6d8;padding:10px;border-radius:10px;font-size:11px;white-space:pre-wrap}
+@media (max-width:520px){ #vx .grid2{grid-template-columns:1fr} }
+@media (prefers-color-scheme: dark){
+  #vx .out .err{background:#3a1d22;border-color:#6b2a33;color:#ffb4bd}
+  #vx .out .err pre{color:#f2c4c9}
+}

@@ -102,16 +102,16 @@ code,.k{font-family:Consolas,'Courier New',monospace;font-size:9pt;background:va
 
   <h3>Cara memakai</h3>
   <ol class="steps">
-    <li>Pilih alat yang kamu perlukan dari menu. Di laptop menunya ada di kiri; di HP menunya ada di atas dan bisa digeser ke samping.</li>
+    <li>Di <b>beranda</b>, tekan tombol besar alat yang kamu perlukan. Alat dikelompokkan per bagian: Audio &amp; Video, Gambar, Dokumen (PDF), dan Lainnya. Tekan <b>← Beranda</b> di kanan atas untuk kembali.</li>
     <li><b>Klik kotak bergaris putus-putus</b> untuk memilih file, atau <b>tarik file</b> dari folder langsung ke kotak itu.</li>
     <li>Atur pilihan bila perlu, tekan tombol biru (Konversi, Kompres, Gabung, dan lain-lain), lalu tekan <b>Unduh</b>. Hasilnya masuk ke folder <i>Downloads</i>.</li>
   </ol>
 
   <h3>Daftar alat</h3>
   <div class="toc">
-    <div class="g"><b>Audio &amp; Video</b><span>MP4 → MP3</span><span>Video → GIF</span><span>Kompres Video</span></div>
+    <div class="g"><b>Audio &amp; Video</b><span>MP4 → MP3</span><span>Video → GIF</span><span>Kompres Video</span><span>Potong Video</span><span>Perpendek Video</span><span>Kecepatan Video</span><span>Sambung Video</span><span>Konversi Video</span></div>
     <div class="g"><b>Gambar</b><span>JPG / PNG / WEBP (termasuk HEIC)</span></div>
-    <div class="g"><b>Dokumen</b><span>Word → PDF</span><span>PDF → Word</span><span>Gambar → PDF</span><span>PDF → Gambar</span><span>Gabung PDF</span><span>Pisah PDF</span><span>Kompres PDF</span></div>
+    <div class="g"><b>Dokumen (PDF)</b><span>PDF → Word</span><span>Word → PDF</span><span>Gambar → PDF</span><span>PDF → Gambar</span><span>Gabung PDF</span><span>Pisah PDF</span><span>Kompres PDF</span></div>
     <div class="g"><b>Lainnya</b><span>Kalkulator</span></div>
   </div>
 
@@ -202,6 +202,64 @@ code,.k{font-family:Consolas,'Courier New',monospace;font-size:9pt;background:va
     </table>
     <div class="tip warn"><b>Perlu Chrome/Edge terbaru.</b> Video panjang butuh waktu lebih lama, jadi biarkan tab tetap terbuka sampai selesai.</div>
   </div>
+</section>
+
+<!-- ===== EDIT VIDEO ===== -->
+<section class="page">
+  <div class="kicker">Bagian 1 (lanjutan)</div>
+  <h2>Edit Video</h2>
+  <div class="rule"></div>
+  <p>Lima alat ini memakai mesin video yang berjalan di browser. Saat pertama dibuka, mesinnya diunduh sekali (±32 MB). Di kanan atas muncul <b>✓ Mesin siap</b>. Setelah itu mesinnya tersimpan, jadi tidak diunduh lagi. Setiap hasil bisa langsung <b>diedit lagi</b> di alat video lain lewat tombol "Lanjut edit hasil ini di…".</p>
+
+  <div class="tool">
+    <h3><span class="ic">✂️</span> Potong Video</h3>
+    <p class="what">Mengambil satu bagian video dengan menentukan titik mulai dan selesai.</p>
+    <ol>
+      <li>Pilih video. Putar atau geser garis waktu ke awal bagian yang diinginkan, lalu tekan <b>📍 Posisi</b> di kolom <b>Mulai</b>. Lakukan hal yang sama untuk <b>Selesai</b>.</li>
+      <li>Tekan <b>▶ Putar bagian ini</b> untuk mengecek, lalu tekan <b>✂️ Potong video</b> dan <b>⬇️ Unduh</b>.</li>
+    </ol>
+    <table class="opt">
+      <tr><td>Cepat</td><td>Hampir instan dan kualitas tetap, tetapi titik potong bisa meleset 1–2 detik.</td></tr>
+      <tr><td>Presisi</td><td>Tepat per frame, tetapi lebih lama.</td></tr>
+    </table>
+  </div>
+
+  <div class="tool">
+    <h3><span class="ic">🧩</span> Perpendek Video</h3>
+    <p class="what">Membuang beberapa bagian dari tengah video. Bagian yang tersisa disambung otomatis.</p>
+    <ol>
+      <li>Pilih video. Putar sampai awal bagian yang mau dibuang, tekan <b>⏺ Tandai mulai buang</b>. Putar sampai akhirnya, lalu tekan <b>⏹ Tandai akhir buang</b>. Ulangi untuk bagian lain.</li>
+      <li>Bagian yang dibuang ditandai merah di garis waktu. Tekan <b>🧩 Buang bagian &amp; sambung</b>, lalu <b>⬇️ Unduh</b>.</li>
+    </ol>
+  </div>
+
+  <div class="tool">
+    <h3><span class="ic">⏩</span> Kecepatan Video</h3>
+    <p class="what">Mempercepat video (jadi lebih pendek) atau memperlambatnya.</p>
+    <ol>
+      <li>Pilih video, lalu pilih kecepatan (0.25× sampai 8×), atau isi <b>target durasi akhir</b>, misalnya <code>0:30</code>.</li>
+      <li>Pilih suara ikut diubah (nada tetap normal) atau tanpa suara, lalu tekan <b>⏩ Ubah kecepatan</b>.</li>
+    </ol>
+  </div>
+
+  <div class="tool">
+    <h3><span class="ic">🔗</span> Sambung Video</h3>
+    <p class="what">Menggabungkan beberapa video menjadi satu, sesuai urutan di daftar.</p>
+    <ol>
+      <li>Tambahkan dua video atau lebih, lalu atur urutannya dengan <b>↑ ↓</b>.</li>
+      <li>Kalau semua video formatnya sama, mode <b>Cepat</b> bisa dipakai. Kalau berbeda, pakai <b>Samakan format</b>: ukurannya disamakan, dan video yang lebih kecil diberi bingkai hitam. Tekan <b>🔗 Sambung video</b>.</li>
+    </ol>
+  </div>
+
+  <div class="tool">
+    <h3><span class="ic">🔄</span> Konversi Video</h3>
+    <p class="what">Mengubah format video, memperkecil ukuran file, mengambil audionya saja, atau menjadikannya GIF.</p>
+    <table class="opt">
+      <tr><td>Format</td><td>MP4, WebM, MOV, MKV, AVI, GIF, serta audio saja: MP3, M4A, WAV.</td></tr>
+      <tr><td>Kualitas</td><td>Tinggi · <b>Seimbang</b> · Hemat ukuran. Resolusi bisa diturunkan sampai 360p.</td></tr>
+    </table>
+  </div>
+  <div class="tip warn"><b>Batas ukuran:</b> sekitar 1–2 GB per file di laptop, dan sebaiknya di bawah 500 MB di HP. Biarkan tab tetap terbuka sampai proses selesai.</div>
 </section>
 
 <!-- ===== GAMBAR ===== -->

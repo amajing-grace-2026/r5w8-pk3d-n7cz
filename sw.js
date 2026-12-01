@@ -1,7 +1,9 @@
-﻿// Service worker Amajing Converter â€” supaya bisa di-instal & tetap terbuka saat offline.
+﻿// Service worker Amajing Converter: supaya bisa di-instal & tetap terbuka saat offline.
 // Strategi "jaringan dulu": selalu ambil versi terbaru dari internet; cache hanya cadangan saat offline.
 // Library besar (PDF, video, HEIC) ikut tersimpan setelah pertama kali dipakai.
-const CACHE = 'amajing-converter-v9';
+// Mesin video (video/vendor/, ±32 MB) disimpan "cache dulu" di cache terpisah supaya tidak diunduh ulang.
+const CACHE = 'amajing-converter-v10';
+const VENDOR = 'amajing-converter-ffmpeg-0.12.10';
 const CORE = ['./', './index.html', './manifest.webmanifest', './brand/ikon.svg', './brand/logo.svg',
   './brand/logo-gelap.svg', './brand/app/ikon-192.png', './brand/app/maskable-512.png'];
 
@@ -11,13 +13,18 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== VENDOR).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
 self.addEventListener('fetch', e => {
-  const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return; // Google Form dll. lewat langsung
+  const req = e.request, url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== location.origin) return; // Google Form dll. lewat langsung
+  if (url.pathname.includes('/video/vendor/')){
+    e.respondWith(caches.open(VENDOR).then(c => c.match(req).then(hit =>
+      hit || fetch(req).then(res => { if (res.ok) c.put(req, res.clone()); return res; }))));
+    return;
+  }
   e.respondWith(
     fetch(req).then(res => {
       if (res.ok){ const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }

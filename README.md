@@ -5,7 +5,7 @@ Kumpulan converter yang jalan langsung di browser. File tidak di-upload ke serve
 
 ## Alat
 
-- **Audio & Video:** MP4 → MP3, Video → GIF, Kompres Video
+- **Audio & Video:** MP4 → MP3, Video → GIF, Kompres Video, Potong / Perpendek / Kecepatan / Sambung / Konversi Video
 - **Gambar:** JPG / PNG / WEBP, termasuk HEIC/HEIF (foto iPhone & Samsung) → JPG
 - **Dokumen:** Word → PDF (buka .docx atau paste), PDF → Word, Gambar → PDF, PDF → Gambar, Gabung PDF, Pisah PDF, Kompres PDF
 - **Lainnya:** Kalkulator
@@ -26,6 +26,7 @@ Paling cocok di Chrome atau Edge versi terbaru (Kompres Video butuh WebCodecs).
 - [mammoth.js](https://github.com/mwilliamson/mammoth.js) — baca file .docx (BSD-2-Clause)
 - [libheif-js](https://github.com/catdad-experiments/libheif-js) — buka foto HEIC/HEIF (LGPL-3.0)
 - [Mediabunny](https://github.com/Vanilagy/mediabunny) — kompres video (MPL-2.0)
+- [ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) core 0.12.10 — alat edit video, di folder `video/vendor/` (MIT; FFmpeg LGPL/GPL)
 
 ---
 ![Amajing Labs](brand/logo.svg)
